@@ -37,12 +37,14 @@ export async function generateMetadata({
 
   const imageProps = post?.image ? urlForImage(post?.image) : null;
 
+  // zh-CN blog posts mirror the English CMS content => noindex them.
   return constructMetadata({
     title: `${post.title}`,
     description: post.excerpt,
     canonicalUrl: `${siteConfig.url}/blog/${params.slug}`,
     image: imageProps?.src,
     locale: params.locale,
+    noIndex: params.locale === "zh-CN",
   });
 }
 

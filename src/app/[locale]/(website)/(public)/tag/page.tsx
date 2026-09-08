@@ -9,15 +9,25 @@ import {
   SORT_FILTER_LIST,
 } from "@/lib/constants";
 import { constructMetadata } from "@/lib/metadata";
+import type { Metadata } from "next";
 import type { SponsorItemListQueryResult } from "@/sanity.types";
 import { sanityFetch } from "@/sanity/lib/fetch";
 import { sponsorItemListQuery } from "@/sanity/lib/queries";
 
-export const metadata = constructMetadata({
-  title: "Tag",
-  description: "Explore by tags",
-  canonicalUrl: `${siteConfig.url}/tag`,
-});
+export async function generateMetadata({
+  params,
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  // zh-CN tag index duplicates the English CMS-driven list => noindex.
+  return constructMetadata({
+    title: "Tag",
+    description: "Explore by tags",
+    canonicalUrl: `${siteConfig.url}/tag`,
+    locale: params.locale,
+    noIndex: params.locale === "zh-CN",
+  });
+}
 
 export default async function TagIndexPage({
   searchParams,

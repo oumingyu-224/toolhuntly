@@ -21,11 +21,17 @@ export async function generateMetadata({
     return;
   }
 
+  // Legal/utility pages (privacy, terms) should never rank in search.
+  // Sanity-generated zh-CN pages duplicate the English versions => noindex.
+  const isLegalPage = ["privacy", "terms"].includes(params.slug);
+  const isZhDuplicate = params.locale === "zh-CN";
+
   return constructMetadata({
     title: page.title,
     description: page.excerpt,
     canonicalUrl: `${siteConfig.url}/${params.slug}`,
     locale: params.locale,
+    noIndex: isLegalPage || isZhDuplicate,
   });
 }
 

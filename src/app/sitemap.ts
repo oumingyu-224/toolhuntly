@@ -1,4 +1,3 @@
-import { COLLECTIONS_PER_PAGE, ITEMS_PER_PAGE } from "@/lib/constants";
 import type {
   BlogCategoryListQueryForSitemapResult,
   BlogListQueryForSitemapResult,
@@ -6,7 +5,6 @@ import type {
   CollectionListQueryForSitemapResult,
   ItemListQueryForSitemapResult,
   PageListQueryForSitemapResult,
-  TagListQueryForSitemapResult,
 } from "@/sanity.types";
 import { sanityFetch } from "@/sanity/lib/fetch";
 import {
@@ -17,7 +15,6 @@ import {
   groupListQueryForSitemap,
   itemListQueryForSitemap,
   pageListQueryForSitemap,
-  tagListQueryForSitemap,
 } from "@/sanity/lib/queries";
 import collection from "@/sanity/schemas/documents/directory/collection";
 import { siteConfig } from "@/config/site";
@@ -45,19 +42,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const sitemapList: MetadataRoute.Sitemap = []; // final result
 
-  // 静态路由：en + zh-CN 各一份（登录/注册页不收录）
-  const staticRoutes: { en: string; zh: string; lastModified: Date }[] = [
+  // 静态路由（登录/注册页不收录）：
+  // - privacy/terms：法律页 noindex，不入 sitemap
+  // - zh-CN 仅保留非后台生成的 UI 页（首页、search、pricing）；
+  //   tag/collection/blog/about 等后台内容页与英文重复，noindex 不入 sitemap
+  const staticRoutes: { en: string; zh?: string; lastModified: Date }[] = [
     { en: "", zh: "zh-CN", lastModified: new Date() },
     { en: "search", zh: "zh-CN/search", lastModified: new Date() },
-    { en: "category", zh: "zh-CN/category", lastModified: new Date() },
-    { en: "group", zh: "zh-CN/group", lastModified: new Date() },
-    { en: "tag", zh: "zh-CN/tag", lastModified: new Date() },
-    { en: "collection", zh: "zh-CN/collection", lastModified: new Date() },
-    { en: "blog", zh: "zh-CN/blog", lastModified: new Date() },
+    { en: "category", lastModified: new Date() },
+    { en: "group", lastModified: new Date() },
+    { en: "tag", lastModified: new Date() },
+    { en: "collection", lastModified: new Date() },
+    { en: "blog", lastModified: new Date() },
     { en: "pricing", zh: "zh-CN/pricing", lastModified: new Date() },
-    { en: "about", zh: "zh-CN/about", lastModified: new Date() },
-    { en: "privacy", zh: "zh-CN/privacy", lastModified: new Date() },
-    { en: "terms", zh: "zh-CN/terms", lastModified: new Date() },
+    { en: "about", lastModified: new Date() },
   ];
 
   for (const route of staticRoutes) {
@@ -66,8 +64,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       url: route.en === "" ? `${site_url}/` : `${site_url}/${route.en}`,
       lastModified,
     });
-    // 分类页面（category/group）内容尚未国际化，暂时只生成英文地址
-    if (route.en !== "category" && route.en !== "group") {
+    if (route.zh) {
       sitemapList.push({
         url: `${site_url}/${route.zh}`,
         lastModified,
@@ -78,7 +75,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [
     itemListQueryResult,
     categoryListQueryResult,
-    tagListQueryResult,
     collectionListQueryResult,
     blogListQueryResult,
     blogCategoryListQueryResult,
@@ -91,9 +87,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     sanityFetch<CategoryListQueryForSitemapResult>({
       query: categoryListQueryForSitemap,
     }),
-    sanityFetch<TagListQueryForSitemapResult>({
-      query: tagListQueryForSitemap,
-    }),
+    // tag 页整体 noindex，不再进入 sitemap（tagListQueryForSitemap 已移除）
     sanityFetch<CollectionListQueryForSitemapResult>({
       query: collectionListQueryForSitemap,
     }),
@@ -116,7 +110,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "sitemap, categoryListQueryResult size:",
     categoryListQueryResult.length,
   );
-  console.log("sitemap, tagListQueryResult size:", tagListQueryResult.length);
   console.log("sitemap, blogListQueryResult size:", blogListQueryResult.length);
   console.log(
     "sitemap, blogCategoryListQueryResult size:",
@@ -135,15 +128,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  const pageCount = Math.ceil(itemListQueryResult.length / ITEMS_PER_PAGE);
-  console.log(`sitemap, item count:${itemListQueryResult.length}, pageCount:${pageCount}`);
-  for (let i = 2; i <= pageCount; i++) {
-    const lastModified = new Date().toISOString();
-    sitemapList.push(
-      { url: `${site_url}/?page=${i}`, lastModified },
-      { url: `${site_url}/zh-CN/?page=${i}`, lastModified },
-    );
-  }
+  // 分页 URL（?page=N）不进 sitemap：列表页 canonical 已统一指向第一页，
+  // 分页页是索引页，不用于排名（SEO 清理规范第 3 条）。
 
   for (const category of categoryListQueryResult) {
     if (category.slug) {
@@ -152,15 +138,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       sitemapList.push(
         { url: `${site_url}${routeUrl}`, lastModified },
       );
-
-      const pageCount = Math.ceil(category.count / ITEMS_PER_PAGE);
-      console.log(`sitemap, category:${category.slug}, count:${category.count}, pageCount:${pageCount}`);
-      for (let i = 2; i <= pageCount; i++) {
-        const paginatedUrl = `/category/${category.slug}?page=${i}`;
-        sitemapList.push(
-          { url: `${site_url}${paginatedUrl}`, lastModified },
-        );
-      }
     } else {
       console.warn(`sitemap, category slug invalid, id:${category._id}`);
     }
@@ -173,61 +150,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       sitemapList.push(
         { url: `${site_url}${routeUrl}`, lastModified },
       );
-
-      const pageCount = Math.ceil((group.count ?? 0) / ITEMS_PER_PAGE);
-      console.log(`sitemap, group:${group.slug}, count:${group.count}, pageCount:${pageCount}`);
-      for (let i = 2; i <= pageCount; i++) {
-        const paginatedUrl = `/group/${group.slug}?page=${i}`;
-        sitemapList.push(
-          { url: `${site_url}${paginatedUrl}`, lastModified },
-        );
-      }
     } else {
       console.warn(`sitemap, group slug invalid, id:${group._id}`);
     }
   }
 
-  for (const tag of tagListQueryResult) {
-    if (tag.slug) {
-      const lastModified = new Date(tag._updatedAt).toISOString();
-      const routeUrl = `/tag/${tag.slug}`;
-      sitemapList.push(
-        { url: `${site_url}${routeUrl}`, lastModified },
-        { url: `${site_url}/zh-CN${routeUrl}`, lastModified },
-      );
-
-      const pageCount = Math.ceil(tag.count / ITEMS_PER_PAGE);
-      console.log(`sitemap, tag:${tag.slug}, count:${tag.count}, pageCount:${pageCount}`);
-      for (let i = 2; i <= pageCount; i++) {
-        const paginatedUrl = `/tag/${tag.slug}?page=${i}`;
-        sitemapList.push(
-          { url: `${site_url}${paginatedUrl}`, lastModified },
-          { url: `${site_url}/zh-CN${paginatedUrl}`, lastModified },
-        );
-      }
-    } else {
-      console.warn(`sitemap, tag slug invalid, id:${tag._id}`);
-    }
-  }
+  // tag 详情页整体 noindex（低质模板聚合页），不再进入 sitemap。
 
   for (const collection of collectionListQueryResult) {
     if (collection.slug) {
       const lastModified = new Date(collection._updatedAt).toISOString();
       const routeUrl = `/collection/${collection.slug}`;
+      // 仅英文版；zh-CN 版与英文重复 noindex，分页不进 sitemap
       sitemapList.push(
         { url: `${site_url}${routeUrl}`, lastModified },
-        { url: `${site_url}/zh-CN${routeUrl}`, lastModified },
       );
-
-      const pageCount = Math.ceil(collection.count / COLLECTIONS_PER_PAGE);
-      console.log(`sitemap, collection:${collection.slug}, count:${collection.count}, pageCount:${pageCount}`);
-      for (let i = 2; i <= pageCount; i++) {
-        const paginatedUrl = `/collection/${collection.slug}?page=${i}`;
-        sitemapList.push(
-          { url: `${site_url}${paginatedUrl}`, lastModified },
-          { url: `${site_url}/zh-CN${paginatedUrl}`, lastModified },
-        );
-      }
     } else {
       console.warn(`sitemap, collection slug invalid, id:${collection._id}`);
     }
@@ -237,9 +174,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (blog.slug) {
       const lastModified = new Date(blog._updatedAt).toISOString();
       const routeUrl = `/blog/${blog.slug}`;
+      // 仅英文版；zh-CN 版与英文重复 noindex
       sitemapList.push(
         { url: `${site_url}${routeUrl}`, lastModified },
-        { url: `${site_url}/zh-CN${routeUrl}`, lastModified },
       );
     } else {
       console.warn(`sitemap, blog post slug invalid, id:${blog._id}`);
@@ -250,20 +187,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (blogCategory.slug) {
       const lastModified = new Date(blogCategory._updatedAt).toISOString();
       const routeUrl = `/blog/category/${blogCategory.slug}`;
+      // 仅英文版；zh-CN 版与英文重复 noindex，分页不进 sitemap
       sitemapList.push(
         { url: `${site_url}${routeUrl}`, lastModified },
-        { url: `${site_url}/zh-CN${routeUrl}`, lastModified },
       );
-
-      const pageCount = Math.ceil(blogCategory.count / ITEMS_PER_PAGE);
-      console.log(`sitemap, blog category:${blogCategory.slug}, count:${blogCategory.count}, pageCount:${pageCount}`);
-      for (let i = 2; i <= pageCount; i++) {
-        const paginatedUrl = `/blog/category/${blogCategory.slug}?page=${i}`;
-        sitemapList.push(
-          { url: `${site_url}${paginatedUrl}`, lastModified },
-          { url: `${site_url}/zh-CN${paginatedUrl}`, lastModified },
-        );
-      }
     } else {
       console.warn(
         `sitemap, blog category slug invalid, id:${blogCategory._id}`,
@@ -275,10 +202,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (page.slug) {
       const lastModified = new Date(page._updatedAt).toISOString();
       // Page 页面在顶级 [slug] 路由（如 /about），不是 /page/about
+      // 仅英文版；zh-CN 版与英文重复 noindex，privacy/terms 法律页 noindex
+      if (page.slug === "privacy" || page.slug === "terms") {
+        continue;
+      }
       const routeUrl = `/${page.slug}`;
       sitemapList.push(
         { url: `${site_url}${routeUrl}`, lastModified },
-        { url: `${site_url}/zh-CN${routeUrl}`, lastModified },
       );
     } else {
       console.warn(`sitemap, page slug invalid, id:${page._id}`);

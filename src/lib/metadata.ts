@@ -231,7 +231,9 @@ export function constructMetadata({
     metadataBase,
     manifest: `${origin}/site.webmanifest`,
     ...(noIndex && {
-      robots: { index: false, follow: false },
+      // noindex,follow: keep the page out of the index but still let Google
+      // follow its outbound links (per SEO cleanup spec).
+      robots: { index: false, follow: true },
     }),
   };
 }

@@ -39,6 +39,10 @@ Sanity 后台（item 文档）
 ```markdown
 # DeepL
 
+**seoTitle:** DeepL – AI-Powered Machine Translation
+
+**link:** [https://www.deepl.com/](https://www.deepl.com/)
+
 ## 0. categories
 **group**
 * **AI Translation** — 理由          ← 一级分类（仅参考，脚本不写入 item）
@@ -88,6 +92,7 @@ Sanity 后台（item 文档）
 
 | md 字段 | Sanity 字段 | 类型 |
 |---------|------------|------|
+| 标题后 **seoTitle:** 行 | seoTitle | string（提取标题文本，新建/更新均写入） |
 | 标题后 **link:** 行 | link | string（提取 URL，新建/更新均写入） |
 | 0. categories（category 子块） | categories | reference[]（按名称查 category 文档 _id） |
 | 1. description | description | string |

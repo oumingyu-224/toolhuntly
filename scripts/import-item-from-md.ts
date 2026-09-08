@@ -22,6 +22,7 @@ const JSON_OUTPUT = path.join(process.cwd(), "item-import.json");
 
 interface ParsedItem {
   name: string;
+  seoTitle: string;
   link: string;
   categories: string[];
   description: string;
@@ -158,12 +159,19 @@ function parseLink(body: string): string {
   return m ? m[1].trim() : "";
 }
 
+/** 解析头部 "**seoTitle:** 标题" 行，提取标题文本 */
+function parseSeoTitle(body: string): string {
+  const m = body.match(/\*\*seoTitle:\*\*[ \t]*(.+)/);
+  return m ? m[1].trim() : "";
+}
+
 /** 解析单个工具 */
 function parseItem(name: string, body: string): ParsedItem {
   const fields = parseFieldBlocks(body);
 
   return {
     name,
+    seoTitle: parseSeoTitle(body),
     link: parseLink(body),
     categories: parseCategories(fields.categories ?? ""),
     description: fields.description ?? "",
@@ -256,6 +264,7 @@ async function main() {
 
     // 项目标准写法：_key 只需在数组内唯一，用 index 作为 _key（参照 src/actions/edit.ts）
     const contentFields = {
+      seoTitle: item.seoTitle || null,
       link: item.link || null,
       description: item.description || null,
       categories: categoryRefs,

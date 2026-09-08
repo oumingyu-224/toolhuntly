@@ -1,6 +1,8 @@
-# Higgsfield
+# Raphael AI
 
-**link:** [https://higgsfield.ai/](https://higgsfield.ai/)
+**seoTitle:** Raphael AI – Free AI Image Generator & Creative Tools
+
+**link:** [https://raphael.app/](https://raphael.app/)
 
 ---
 
@@ -8,260 +10,28 @@
 
 **group**
 
-* **AI Video Generator** — Higgsfield focuses on generating, editing, and controlling cinematic AI video.
-* **AI Image Generator** — Provides professional image generation, editing, and visual development workflows.
-* **AI Creative Tools** — Combines multiple generative models and production tools into a unified creative workspace.
+* **AI Image Generation** — Raphael AI centers on generating and transforming images with multiple AI models.
+* **AI Video Generation** — The platform also provides text-to-video and image-to-video generation.
+* **AI Creative Tools** — It combines generation, editing, enhancement, and other image-focused tools in one workspace.
 
 **category**
 
-* **AI Video Generator** — Supports text-to-video, image-to-video, video editing, motion control, and cinematic production.
-* **AI Image Generator** — Generates commercial-ready images with multiple image models and editing tools.
-* **AI Video Editor** — Enables users to modify footage, replace elements, and create visual variations with AI.
-* **AI Creative Suite** — Combines image, video, audio, editing, workflow automation, and creative production tools.
+* **AI Image Generator** — Its primary workflow turns text prompts and references into AI-generated images.
+* **AI Image Editor** — Provides tools for editing, expanding, enhancing, and transforming generated or uploaded images.
+* **AI Video Generator** — Supports creating short videos from text prompts and still images.
+* **AI Image Upscaler** — Includes image upscaling for increasing the resolution and improving image detail.
 
 ---
 
 ## 1. description
 
-AI creative platform for generating cinematic images, videos, ads, and visual content.
+Free AI platform for generating, editing, upscaling, and animating images.
 
 ---
 
 ## 2. planLabel
 
 **Freemium**
-
----
-
-## 3. platforms
-
-**Web, Discord**
-
----
-
-## 4. whatIs
-
-Higgsfield is an AI-native creative platform for generating and editing images, videos, and other visual content. It brings multiple leading AI models into a single workspace and adds tools for cinematic camera control, character consistency, image editing, advertising, and creative workflows.
-
-It is designed for filmmakers, creators, marketing teams, advertisers, designers, and other professionals producing visual content.
-
----
-
-## 5. coreFeatures
-
-**01. AI Video Generation**
-Higgsfield provides access to multiple AI video models for creating cinematic videos from text prompts, images, and reference material. Users can control motion, camera direction, scenes, and other visual elements.
-
-**02. AI Image Generation**
-Users can generate professional images using multiple leading image models within the same workspace. The platform supports different aspect ratios, high-resolution output, and visual references.
-
-**03. Cinematic Camera Control**
-Cinema Studio provides controls for camera movement, lenses, focal lengths, lighting, and other filmmaking parameters to create more deliberate cinematic shots.
-
-**04. Character Consistency**
-Soul ID helps maintain a consistent character identity across multiple generated images and video clips, making it suitable for storyboards, campaigns, and recurring characters.
-
-**05. AI Video Editing**
-Users can upload existing footage and use AI to modify styles, replace objects, adjust scenes, and create variations without recreating the entire video.
-
-**06. Multi-Model Creative Workflow**
-Higgsfield integrates multiple image and video models into one workspace, allowing creators to compare models and chain image, video, and editing steps within a single workflow.
-
----
-
-## 6. useCases
-
-**Film and Pre-Production**
-Filmmakers can visualize scripts, experiment with camera setups, create storyboards, and develop cinematic scenes before production.
-
-**Marketing and Advertising**
-Marketing teams can create product advertisements, UGC-style videos, campaign variations, and social media creatives without traditional production costs.
-
-**Content Creation**
-Creators can generate short-form videos, visual effects, social content, thumbnails, and other assets for platforms such as TikTok, Instagram, and YouTube.
-
-**E-commerce**
-Brands can transform product images into promotional videos and place products into different environments without arranging traditional photoshoots.
-
----
-
-## 7. quickFacts
-
-**domainRating:** DR 74 (estimated)
-
-**platforms:** Web, Discord
-
-**languages:** English
-
----
-
-## 8. faqs
-
-**question:** Is Higgsfield free to use?
-**answer:** Higgsfield provides a free tier with limited access to selected models and generation capabilities. Paid individual and business plans provide larger monthly credit allowances, access to additional models, and higher generation capacity. Unused subscription credits generally expire at the end of the billing cycle.
-
-**question:** What can Higgsfield generate?
-**answer:** Higgsfield supports both image and video generation, along with AI-powered editing and creative workflows. Users can create cinematic scenes, product visuals, advertisements, character-based content, and social media assets. The exact models and generation options depend on the selected tool and subscription plan.
-
-**question:** Does Higgsfield have an API?
-**answer:** Higgsfield's current developer-oriented integrations include MCP and CLI-based access for compatible AI agents and development workflows. The platform also supports integrations with tools such as Claude, ChatGPT, and Cursor. This is different from a conventional public image-generation API, so developers should check the supported integration method for their specific workflow.
-
-**question:** How accurate is Higgsfield?
-**answer:** Higgsfield does not provide a universal accuracy percentage for its generated images or videos. Output quality depends on the underlying model, prompt, reference material, motion requirements, and generation settings. Its multi-model approach allows creators to choose different models for different visual requirements.
-
-**question:** Is Higgsfield suitable for professional commercial use?
-**answer:** Higgsfield is explicitly positioned toward professional creators, filmmakers, marketers, and commercial visual production. Its platform includes tools for cinematic control, consistent characters, advertising workflows, and high-resolution image generation. Commercial usage rights and restrictions depend on the applicable plan and the specific model or content being generated.
-
-
-
-# Hailuo AI
-
-**link:** [https://hailuoai.video/](https://hailuoai.video/)
-
----
-
-## 0. categories
-
-**group**
-
-* **AI Video Generator** — Hailuo AI primarily focuses on generating and transforming video with AI.
-* **AI Image Generator** — The platform also includes AI image creation and image-based creative workflows.
-* **AI Creative Tools** — Its broader toolkit covers video, images, music, editing, and AI-assisted creative production.
-
-**category**
-
-* **AI Video Generator** — Supports text-to-video and image-to-video generation for cinematic and creative content.
-* **AI Image Generator** — Provides AI image creation and image-based generation workflows.
-* **AI Video Editor** — Includes AI-assisted editing and transformation capabilities for existing visual content.
-* **AI Avatar Generator** — Supports avatar-based video creation for character and presentation content.
-
----
-
-## 1. description
-
-AI creative platform for generating videos, images, avatars, music, and visual content.
-
----
-
-## 2. planLabel
-
-**Freemium**
-
----
-
-## 3. platforms
-
-**Web, iOS, Android**
-
----
-
-## 4. whatIs
-
-Hailuo AI is an AI-powered creative platform focused on generating and transforming videos and images. It supports text-to-video, image-to-video, subject references, AI editing, avatars, and other creative workflows for producing short-form visual content.
-
-It is designed for creators, marketers, advertisers, designers, filmmakers, and social media users who want to create visual content with generative AI.
-
----
-
-## 5. coreFeatures
-
-**01. Text-to-Video Generation**
-Hailuo AI can turn natural-language prompts into short AI-generated videos with cinematic motion, visual effects, and scene composition.
-
-**02. Image-to-Video Generation**
-Users can upload a photo or image and transform it into an animated video while allowing the AI to generate subject movement, camera motion, and scene transitions.
-
-**03. Subject Reference**
-Reference images can be used to help maintain a character or subject across generated scenes, making the feature useful for recurring characters, personal avatars, and short-form storytelling.
-
-**04. AI Image Generation and Editing**
-Hailuo AI provides image creation and editing tools for generating visual assets, transforming existing images, and applying creative styles.
-
-**05. AI Avatar Creation**
-The platform supports avatar-based video creation for character-driven content, presentations, and social media production.
-
-**06. AI Creative Agent**
-Hailuo Agent brings together video, image, sound, music, and editing capabilities in a more automated workflow, allowing users to create multiple types of media from a single creative instruction.
-
----
-
-## 6. useCases
-
-**Social Media Content**
-Creators can turn photos, ideas, or short prompts into videos for platforms such as TikTok, Instagram, and YouTube.
-
-**Marketing and Advertising**
-Marketing teams can create product videos, promotional visuals, advertisements, and creative variations without relying entirely on traditional video production.
-
-**Film and Visual Development**
-Filmmakers and visual creators can use text-to-video and image-to-video generation to experiment with scenes, characters, camera movement, and visual concepts.
-
-**Personal and Character Content**
-Users can create avatar videos, character-based clips, photo animations, and other personalized visual content from reference images.
-
----
-
-## 7. quickFacts
-
-**domainRating:** DR 75 (estimated)
-
-**platforms:** Web, iOS, Android
-
-**languages:** English, Chinese, Japanese, Korean, Portuguese, Spanish, and other supported interface languages
-
----
-
-## 8. faqs
-
-**question:** Is Hailuo AI free to use?
-**answer:** Hailuo AI provides free access with limited generation capabilities and credits. Paid subscription plans provide additional credits, faster processing, higher usage limits, and benefits such as watermark-free downloads. The exact available credits and features can vary by plan and current promotion.
-
-**question:** Can Hailuo AI generate videos from text and images?
-**answer:** Yes. Hailuo AI supports both text-to-video and image-to-video workflows. Users can describe a scene with a prompt or upload an image as the starting point for video generation. Some models also provide subject-reference capabilities for improving visual consistency.
-
-**question:** Does Hailuo AI provide an API?
-**answer:** Hailuo AI is primarily presented as a consumer and creative production platform rather than a conventional public developer API service. Its current product ecosystem focuses on web and mobile creation workflows and AI-powered creative tools. Developers requiring direct programmatic access should verify the currently available developer options before building an integration.
-
-**question:** How accurate and consistent is Hailuo AI?
-**answer:** Hailuo AI is optimized for visual generation quality, motion, and creative interpretation rather than factual accuracy. Results can vary depending on the model, prompt, reference image, and complexity of the requested motion. Subject references and image-to-video workflows can help improve consistency across generated content.
-
-**question:** Can Hailuo AI content be used commercially?
-**answer:** Commercial usage depends on the applicable subscription, content type, and current service terms. Paid plans can provide additional usage rights and remove certain restrictions such as watermarks. Users producing commercial content should confirm the license terms of the specific plan and model before publishing or monetizing generated material.
-
-
-
-# Sandcastles
-
-**link:** [https://sandcastles.ai/](https://sandcastles.ai/)
-
----
-
-## 0. categories
-
-**group**
-
-* **AI Marketing** — Sandcastles uses performance data and AI analysis to help creators and brands develop more effective social media content.
-* **AI Writing** — Its core workflow includes AI-powered hooks, ideas, research, and short-form video script generation.
-* **Social Media Tools** — The platform tracks high-performing content and channels across major short-form social platforms.
-
-**category**
-
-* **AI Social Media Assistant** — Helps creators research competitors, analyze content performance, and develop social media strategies.
-* **AI Writing** — Generates hooks and short-form video scripts based on proven storytelling frameworks.
-* **Content Research** — Provides searchable data on high-performing videos, channels, transcripts, and content patterns.
-* **AI Marketing** — Uses performance insights and competitor analysis to support content strategy and audience growth.
-
----
-
-## 1. description
-
-AI platform for researching viral content and creating data-backed short-form video scripts.
-
----
-
-## 2. planLabel
-
-**Paid**
 
 ---
 
@@ -273,51 +43,53 @@ AI platform for researching viral content and creating data-backed short-form vi
 
 ## 4. whatIs
 
-Sandcastles is an AI-powered social media research and content strategy platform built for creators and brands. It analyzes high-performing videos and channels across Instagram, TikTok, and YouTube, then helps users turn those insights into hooks, ideas, and short-form video scripts.
+Raphael AI is a web-based generative AI platform focused on image creation and visual editing. It provides access to multiple image and video models, allowing users to generate images from text or references, edit existing visuals, upscale images, and create short videos.
+
+It is designed for creators, designers, marketers, e-commerce teams, and other users who need fast AI-assisted visual production.
 
 ---
 
 ## 5. coreFeatures
 
-**01. Viral Content Discovery**
-Sandcastles helps users find high-performing videos and identify outliers within specific niches. Its database contains millions of analyzed videos for content research.
+**01. AI Text-to-Image Generation**
+Raphael AI generates images from natural-language prompts and supports different aspect ratios, output counts, styles, and image models.
 
-**02. Competitor Channel Research**
-Users can build curated feeds of successful channels and track competitors across Instagram, TikTok, and YouTube. This makes it easier to monitor trends and identify repeatable content patterns.
+**02. Multi-Model Image Generation**
+The platform provides access to multiple image models, including GPT Image 2, Nano Banana, and Seedream models, allowing users to select different models for different visual requirements.
 
-**03. Viral Hook Generation**
-The platform generates multiple hooks based on templates associated with high-performing content. This helps creators develop stronger openings for short-form videos.
+**03. AI Image Editing**
+Users can edit and transform existing images with AI-powered tools, including background removal, image expansion, style transformation, and other editing workflows.
 
-**04. Viral Content Analysis**
-Sandcastles analyzes hooks, storytelling structures, formats, and styles to explain why particular videos performed well. Users can use these insights to inform their own content strategy.
+**04. Image-to-Image Generation**
+Reference images can be supplied to guide the generation process, helping users preserve visual characteristics while creating new or modified images.
 
-**05. AI Script Writing**
-Users can turn researched ideas into short-form video scripts using data-backed storytelling frameworks. The workflow is designed to reduce the time required for research and script development.
+**05. AI Video Generation**
+Raphael AI supports text-to-video and image-to-video workflows for creating short AI-generated video clips from prompts or still images.
 
-**06. Content Analytics and Workspaces**
-Verified social channels can receive personal performance analytics, while workspaces help users organize research and ideas by niche. Higher plans provide more channels, workspaces, and competitor tracking capacity.
+**06. Image Upscaling and Enhancement**
+The platform provides AI-powered image upscaling and enhancement tools for improving the resolution and usability of generated or existing images.
 
 ---
 
 ## 6. useCases
 
-**Content Creators**
-Creators can research successful videos in their niche, identify patterns, generate hooks, and turn proven ideas into original scripts.
+**Creative Design**
+Designers can generate visual concepts, illustrations, product imagery, and stylistic variations from prompts and reference images.
 
-**Social Media Marketing**
-Marketing teams can monitor competitors, analyze successful campaigns, and use performance data to guide short-form content strategy.
+**Marketing and Advertising**
+Marketing teams can create promotional graphics, campaign visuals, social media assets, and advertising concepts without producing every image manually.
 
-**Agencies**
-Agencies can organize multiple content strategies into separate workspaces and track competitor channels for different clients or niches.
+**E-commerce**
+E-commerce teams can generate product showcase visuals, modify backgrounds, expand images, and create alternative product presentations for online stores.
 
-**Personal Brand Growth**
-Professionals building a personal brand can analyze their own channel performance, identify content opportunities, and develop more data-informed video ideas.
+**Content Creation**
+Creators can produce illustrations, thumbnails, social media graphics, and short AI-generated videos as part of a broader content workflow.
 
 ---
 
 ## 7. quickFacts
 
-**domainRating:** DR 46 (estimated)
+**domainRating:** DR 55 (estimated)
 
 **platforms:** Web
 
@@ -327,26 +99,28 @@ Professionals building a personal brand can analyze their own channel performanc
 
 ## 8. faqs
 
-**question:** How much does Sandcastles cost?
-**answer:** Sandcastles currently offers paid Pro, Visionary, and Titan plans. Pro starts at $49 per month when billed monthly or $39 per month when billed annually. Higher tiers increase monthly credits, channel verification limits, workspaces, competitor tracking, and automation capabilities.
+**question:** Is Raphael AI free to use?**
+**answer:** Raphael AI offers a free generation mode that does not require registration and provides unlimited basic generations. Signed-in users can access daily credits and additional models, while paid Pro, Ultimate, and Max plans provide larger credit allowances, faster generation, no watermarks, and other premium features. Commercial use is reserved for paid subscribers under the applicable terms.
 
-**question:** Does Sandcastles offer a free plan or free credits?
-**answer:** The website promotes a free trial, but the core product is subscription-based rather than a permanently free plan. Usage is based on monthly credits, with video analysis and script writing consuming credits. The available trial conditions and subscription limits can change.
+**question:** Does Raphael AI support multiple AI models?**
+**answer:** Yes. Raphael AI is built around a multi-model workflow rather than a single image model. Its current model selection includes options such as GPT Image 2, Nano Banana variants, Seedream models, and other image and video models. Different models are positioned for different needs such as photorealism, text rendering, editing, or cinematic generation.
 
-**question:** Does Sandcastles have an API?
-**answer:** API access is included with the Titan plan. Sandcastles also provides an MCP connector that can connect its social data to compatible AI workflows. API availability is therefore tied to higher-tier usage rather than the standard Pro or Visionary plans.
+**question:** Does Raphael AI have an API?**
+**answer:** Raphael AI does not currently offer a public API. The platform states that API access is planned for a future release. Current usage is primarily through the web application rather than direct developer integration.
 
-**question:** How accurate is Sandcastles' content analysis?
-**answer:** Sandcastles bases its insights on performance data from analyzed social media content and identifies high-performing outliers, hooks, storytelling patterns, formats, and styles. However, viral performance is inherently influenced by audience, timing, platform dynamics, and other factors. Its recommendations should be treated as data-backed guidance rather than guaranteed predictions of future performance.
+**question:** How accurate is Raphael AI?**
+**answer:** Raphael AI does not publish a universal accuracy score for image generation. Its quality depends on the selected model, prompt, reference images, and generation settings. Results can vary between models and generations, so important commercial assets may still require human review and editing.
 
-**question:** Does Sandcastles require access to social media accounts?
-**answer:** No. Connecting social media accounts is optional, so users can still use the platform for content and competitor research without linking their own channels. Connecting verified channels enables additional personal analytics and more tailored insights. Higher-tier plans support more verified channels and more frequent data refreshes.
+**question:** Can Raphael AI be used for commercial projects?**
+**answer:** Paid subscribers can use generated images for personal or commercial purposes subject to the platform's terms and applicable law. Free users are limited to personal and other non-commercial use unless Raphael explicitly provides an exception. Users are responsible for ensuring that their prompts, uploaded materials, and generated outputs do not violate third-party rights.
 
 
 
-# Manus
+# HIX AI
 
-**link:** [https://manus.im/](https://manus.im/)
+**seoTitle:** HIX AI – All-in-One AI Agent Workspace for Creation
+
+**link:** [https://hix.ai/](https://hix.ai/)
 
 ---
 
@@ -354,22 +128,22 @@ Professionals building a personal brand can analyze their own channel performanc
 
 **group**
 
-* **AI Agent** — Manus is an autonomous AI agent designed to execute multi-step tasks rather than only provide conversational answers.
-* **AI Productivity** — It can research, analyze information, create documents and presentations, and build digital products.
-* **Developer Tools** — Manus provides API access and development-oriented capabilities for integrating AI agents into automated workflows.
+* **AI Agent** — HIX AI provides an agentic workspace that can research, analyze, write, design, code, and create content through multi-step workflows.
+* **AI Productivity** — Combines research, document creation, presentations, writing, coding, and creative production in one platform.
+* **AI Creative Tools** — Includes dedicated AI agents for generating images, videos, slides, and other marketing assets.
 
 **category**
 
-* **AI Agent** — Core platform focused on autonomous task execution and multi-step workflows.
-* **AI Research** — Performs deep and wide research, gathers information, and produces structured results.
-* **AI Website Builder** — Can build and deploy websites and web applications from natural-language instructions.
-* **AI Slides Generator** — Generates structured presentation decks with research and content generation.
+* **AI Agent** — Its core product is an AI agent workspace built to execute multi-step tasks.
+* **AI Research** — Provides deep research with real-time internet access and structured research reports.
+* **AI Writing** — Includes AI Writer and AI Article Writer tools for different content-generation workflows.
+* **AI Image & Video Generator** — Provides dedicated AI agents for image and video creation using multiple models.
 
 ---
 
 ## 1. description
 
-Autonomous AI agent for research, coding, websites, slides, and complex workflows.
+All-in-one AI agent workspace for research, writing, coding, images, video, and slides.
 
 ---
 
@@ -381,88 +155,89 @@ Autonomous AI agent for research, coding, websites, slides, and complex workflow
 
 ## 3. platforms
 
-**Web, API, iOS, Android, Windows, macOS**
+**Web, Windows, macOS, Chrome Extension**
 
 ---
 
 ## 4. whatIs
 
-Manus is an autonomous AI agent platform designed to complete multi-step tasks with less manual guidance. It can conduct research, create slides, build websites, analyze information, work with files, and perform other complex tasks through an agent-based workflow.
+HIX AI is an AI agent workspace that combines research, writing, coding, image generation, video creation, document generation, and presentation building in one platform. It can use multiple AI models and automate multi-step workflows from a single instruction.
 
-It is designed for professionals, researchers, creators, developers, businesses, and users who want AI to execute tasks rather than only generate individual responses.
+It is designed for marketers, researchers, analysts, founders, educators, content creators, and other professionals who need AI-assisted research and content production.
 
 ---
 
 ## 5. coreFeatures
 
-**01. Autonomous Task Execution**
-Manus can break down complex instructions into multiple steps, use available tools, and work toward a completed result with less user intervention.
+**01. AI Agent Workspace**
+HIX AI can coordinate multi-step tasks across research, writing, analysis, coding, and creative production. Users can give a broader objective instead of completing each step manually.
 
-**02. Deep and Wide Research**
-Research features allow Manus to investigate topics, gather information from multiple sources, and produce structured research outputs for more demanding information tasks.
+**02. Deep Research Agent**
+Its research agent can access current online information and turn research findings into structured reports. It is designed for tasks requiring broader information gathering and synthesis.
 
-**03. AI Website Development**
-Manus can build websites and web applications from natural-language instructions and provide deployment capabilities for completed projects.
+**03. AI Writing and Article Creation**
+HIX AI includes dedicated writing agents for producing long-form articles and other content types. Outputs can be generated in formats such as Markdown or rich text.
 
-**04. AI Slide Generation**
-Manus can create presentation decks with structured content and research-driven insights, reducing the manual work required to prepare presentations.
+**04. AI Image and Video Creation**
+Dedicated image and video agents support creative generation workflows, with access to a regularly updated selection of third-party AI models.
 
-**05. Browser and Computer Operation**
-Manus can interact with web environments and perform browser-based tasks, enabling workflows that require navigation, information gathering, and action execution.
+**05. AI Slides and Documents**
+The platform can transform prompts, files, and other inputs into presentation decks and visual documents. Slide generation combines research, content creation, and visual generation in a single workflow.
 
-**06. API and Workflow Integration**
-The Manus API allows developers to create and manage agent tasks programmatically, send follow-up instructions, handle files, and integrate Manus into automated applications and workflows.
+**06. AI Coding and Working Code**
+HIX AI can turn prompts, files, or links into functional code and assist with software-related tasks. Its broader agent workflow can combine research, analysis, coding, and content generation.
 
 ---
 
 ## 6. useCases
 
+**Marketing Campaigns**
+Marketing professionals can research current trends, create on-brand copy, and generate image and video assets within one workflow.
+
 **Research and Analysis**
-Researchers and professionals can delegate multi-step research tasks to Manus and receive organized findings, reports, and supporting analysis.
+Researchers and analysts can use the Deep Research Agent to gather online information, extract insights, and turn findings into polished reports or presentations.
 
-**Website Development**
-Non-technical users and developers can describe a website or web application in natural language and use Manus to build and deploy the project.
+**Business and Product Development**
+Founders can use HIX AI to refine product concepts, prepare business plans, create prototypes, and develop launch materials.
 
-**Business Presentations**
-Business professionals can use Manus to research a topic and turn the findings into structured presentation slides with less manual preparation.
-
-**Workflow Automation**
-Developers and teams can connect Manus through its API to automate agent-based tasks, coordinate multi-step processes, and integrate AI execution into existing systems.
+**Education**
+Teachers and educators can generate lesson plans, presentations, learning materials, and summaries from existing content to reduce preparation time.
 
 ---
 
 ## 7. quickFacts
 
-**domainRating:** DR 76 (estimated)
+**domainRating:** DR 75 (estimated)
 
-**platforms:** Web, API, iOS, Android, Windows, macOS
+**platforms:** Web, Windows, macOS, Chrome Extension
 
-**languages:** English, Chinese, Japanese, Korean, and other supported languages
+**languages:** English, Spanish, French, Portuguese, Italian, Japanese, Thai, Polish, Korean, German, Russian, Danish, Arabic, Norwegian, Dutch, Indonesian, Traditional Chinese, Simplified Chinese, Turkish
 
 ---
 
 ## 8. faqs
 
-**question:** Is Manus free to use?
-**answer:** Manus offers a Free plan with limited access to its Chat Mode and Agent Mode. Free users receive daily refreshed credits and can run a limited number of concurrent and scheduled tasks. Paid Pro and Team plans provide more credits, additional models, and broader workflow capabilities.
+**question:** Is HIX AI free to use?
+**answer:** Yes. HIX AI has a Free plan that currently includes 20 credits. Paid Pro and Max plans provide substantially greater access to agentic workflows, models, research, writing, image, video, and other advanced capabilities. The exact limits depend on the plan and individual feature.
 
-**question:** Does Manus offer free credits?
-**answer:** Yes. The Free plan currently includes daily refreshed credits, and new users can also receive introductory credits when signing up. Free access is intended for trying the platform and handling lighter workloads. More demanding research, development, and agent tasks generally require a paid plan.
+**question:** What does the free HIX AI plan include?
+**answer:** The Free plan provides a limited number of credits for trying HIX AI and its available capabilities. Some standard chat models have broader access, while advanced models and agentic features are more restricted. Usage limits vary by tool, so the free tier is best suited to testing the platform and handling lighter tasks.
 
-**question:** Does Manus have an API?
-**answer:** Yes. Manus provides a REST API that allows developers to create and manage AI agent tasks programmatically. The API supports tasks, projects, files, follow-up interactions, and other workflow operations. It is intended for integrating Manus agents into applications and automated systems.
+**question:** Does HIX AI have an API?
+**answer:** The core HIX AI workspace is primarily designed as a user-facing web and desktop product rather than a general-purpose developer API. The platform focuses on AI agents, content creation, research, and multi-model workflows. Developers looking for direct API access should distinguish HIX AI's consumer workspace from any separate developer services or model providers it integrates.
 
-**question:** How accurate are Manus results?
-**answer:** Manus can perform multi-step research and reasoning, but its outputs are not guaranteed to be correct. Accuracy depends on the quality of the available information, task complexity, instructions, and tools used during execution. Important factual or business-critical results should still be reviewed before use.
+**question:** How accurate is HIX AI?
+**answer:** Accuracy depends on the underlying AI model, task, instructions, and information source. HIX AI provides research features with real-time internet access, which can improve the freshness of information, but generated content can still contain factual errors. Important research and business-critical outputs should be reviewed before publication or decision-making.
 
-**question:** Is Manus suitable for professional and business use?
-**answer:** Yes. Manus provides Pro and Team plans with features aimed at professional and organizational workflows. Team capabilities include SSO, usage analytics, access controls, and options related to data training. Its API and deployment capabilities also make it suitable for more advanced business automation.
+**question:** Is HIX AI suitable for professional use?
+**answer:** Yes. HIX AI is explicitly positioned for marketing professionals, researchers, analysts, founders, educators, and other business users. Its workspace combines research, writing, coding, presentations, images, and video, which makes it suitable for end-to-end knowledge and content workflows. Team and enterprise-oriented options provide additional support and organizational capabilities.
 
 
+# Pollo AI
 
-# ElevenLabs
+**seoTitle:** Pollo AI – AI Video, Image & Marketing Creative Suite
 
-**link:** [https://elevenlabs.io/](https://elevenlabs.io/)
+**link:** [https://pollo.ai/](https://pollo.ai/)
 
 ---
 
@@ -470,22 +245,256 @@ Developers and teams can connect Manus through its API to automate agent-based t
 
 **group**
 
-* **AI Audio** — ElevenLabs specializes in AI-generated speech, music, sound effects, voice transformation, and audio processing.
-* **AI Creative Tools** — Its creative platform supports audio, video, voice, and multimedia content production.
-* **Developer Tools** — ElevenLabs provides APIs and agent infrastructure for integrating AI audio and conversational capabilities into applications.
+* **AI Video Generation** — Pollo AI provides a broad set of AI video generation, transformation, editing, and enhancement tools.
+* **AI Image Generation** — It supports AI image generation, editing, upscaling, and visual transformation.
+* **AI Marketing** — Marketing Studio is built specifically for creating advertisements, UGC videos, product visuals, and e-commerce content.
 
 **category**
 
-* **AI Voice Generator** — Core platform for generating natural and expressive AI speech from text.
-* **AI Voice Cloning** — Allows users to create custom voices and clone existing voices.
-* **AI Music Generator** — Generates music from natural-language prompts across different genres and styles.
-* **AI Dubbing** — Translates and dubs audio and video while preserving the original speakers' characteristics and expression.
+* **AI Video Generator** — Supports text-to-video, image-to-video, reference-to-video, and video-to-video generation.
+* **AI Image Generator** — Provides image generation, image-to-image workflows, editing, and enhancement.
+* **AI Video Editor** — Includes AI-powered video editing, effects, face swapping, background removal, lip sync, and upscaling.
+* **AI Marketing** — Provides dedicated workflows for product videos, UGC ads, social content, and e-commerce creatives.
 
 ---
 
 ## 1. description
 
-AI audio platform for voice generation, cloning, dubbing, music, and sound creation.
+AI creative suite for generating videos, images, ads, avatars, and marketing content.
+
+---
+
+## 2. planLabel
+
+**Freemium**
+
+---
+
+## 3. platforms
+
+**Web, iOS, Android, Windows, macOS, Chrome Extension**
+
+---
+
+## 4. whatIs
+
+Pollo AI is an all-in-one AI creative platform for generating and editing videos, images, audio, and marketing content. It combines its own models with access to multiple leading third-party AI models in a single workspace.
+
+The platform is designed for creators, marketers, e-commerce teams, agencies, and businesses that need to produce visual content at scale.
+
+---
+
+## 5. coreFeatures
+
+**01. AI Video Generation**
+Pollo AI supports text-to-video, image-to-video, reference-to-video, and video-to-video generation. Users can work with multiple video models from a single interface.
+
+**02. AI Image Generation and Editing**
+The platform provides image generation, image-to-image transformation, photo editing, background removal, object removal, face swapping, and image upscaling.
+
+**03. Multi-Model AI Creation**
+Pollo AI brings together models from providers such as Veo, Sora, Kling, Seedance, Wan, FLUX, GPT Image, and other image and video systems. This allows users to select different models according to their creative requirements.
+
+**04. AI Avatars and Audio**
+Users can create AI avatars, product avatars, talking avatars, AI voices, cloned voices, text-to-speech output, and sound effects for multimedia content.
+
+**05. Marketing Studio**
+Marketing Studio provides specialized workflows for UGC ads, product videos, social media advertisements, product photography, virtual try-on content, and platform-specific marketing assets.
+
+**06. Pollo Agent**
+Pollo Agent can handle the creative process from an initial idea to production-ready output, including story videos, video advertisements, product visuals, social posts, and graphic designs.
+
+---
+
+## 6. useCases
+
+**Social Media Content**
+Creators can generate short videos, reels, social posts, thumbnails, and other visual assets without switching between multiple AI generation platforms.
+
+**Marketing and Advertising**
+Marketing teams can create UGC ads, product videos, promotional content, and campaign variations using dedicated advertising workflows.
+
+**E-commerce**
+Online sellers can transform product photos, product pages, and URLs into product videos, listing imagery, virtual try-on content, and other sales-oriented creatives.
+
+**Agencies and Studios**
+Agencies can use multiple image and video models from one platform to produce client-ready campaigns, creative concepts, and content variations at scale.
+
+---
+
+## 7. quickFacts
+
+**domainRating:** DR 76 (estimated)
+
+**platforms:** Web, iOS, Android, Windows, macOS, Chrome Extension
+
+**languages:** English, Japanese, Russian, Spanish, Portuguese, Thai, Italian, Turkish, German, Dutch, French, Polish, Korean, Arabic, Norwegian, Danish, Indonesian, Traditional Chinese, Simplified Chinese
+
+---
+
+## 8. faqs
+
+**question:** Is Pollo AI free to use?
+**answer:** Yes. Pollo AI offers a Free plan that allows users to try its image and video generation tools with limited credits. Paid plans provide larger credit allocations, access to additional capabilities, and benefits such as higher generation limits and broader model access. Subscription options and promotional offers may change over time.
+
+**question:** How does Pollo AI's credit system work?
+**answer:** Generation costs depend on factors such as the selected model, tool, video duration, number of outputs, and resolution. Subscription credits are allocated according to the selected plan and do not roll over to the next billing cycle. Pollo AI also offers add-on credits for eligible users, which can be purchased separately.
+
+**question:** Does Pollo AI have an API?
+**answer:** Yes. Pollo AI provides a dedicated API for developers and businesses that want to integrate AI image and video generation into their own applications. Its API gives programmatic access to multiple AI generation models rather than limiting developers to a single model. API usage is billed separately according to the applicable API pricing.
+
+**question:** How accurate is Pollo AI?
+**answer:** Pollo AI does not provide a single accuracy score for its image and video generation. Output quality varies significantly by model, prompt, reference material, and generation settings. Because Pollo AI aggregates multiple models, users can choose different systems when a particular model performs better for a specific visual task.
+
+**question:** Can Pollo AI content be used commercially?
+**answer:** Pollo AI supports commercial-use workflows, including dedicated marketing and e-commerce generation features. Commercial rights can vary according to the subscription plan, model, and type of generated content. Businesses should review the applicable usage terms before using AI-generated assets in commercial campaigns or customer-facing materials.
+
+
+# Image ditor
+
+**seoTitle:** AI Image Editor – AI Image Generator & Photo Editor
+
+**link:** [https://imgeditor.co/](https://imgeditor.co/)
+
+---
+
+## 0. categories
+
+**group**
+
+* **AI Image Generation** — The platform focuses on generating images from text prompts and reference images using multiple AI image models.
+* **AI Image Editing** — It provides prompt-based editing, image fusion, background removal, and controlled visual transformations.
+* **AI Video Generation** — It also supports short-form AI video generation from text and visual references.
+
+**category**
+
+* **AI Image Generator** — Generates new images from natural-language prompts and reference media.
+* **AI Image Editor** — Enables conversational editing and precise modifications to existing images.
+* **AI Video Generator** — Generates short videos from text, images, and other reference media.
+* **AI Image Upscaler** — Provides high-resolution enhancement with output support up to 4K.
+
+---
+
+## 1. description
+
+AI platform for generating, editing, upscaling, and animating images and videos.
+
+---
+
+## 2. planLabel
+
+**Freemium**
+
+---
+
+## 3. platforms
+
+**Web, API**
+
+---
+
+## 4. whatIs
+
+AI Image Editor is an independent AI creation workspace for generating and editing images and short videos. It combines multiple AI image and video models with prompt-based editing, reference media, character consistency, and credit-based generation.
+
+The platform is aimed at creators, marketers, designers, e-commerce businesses, and teams that need fast visual content production.
+
+---
+
+## 5. coreFeatures
+
+**01. Text-to-Image Generation**
+Users can create images from natural-language prompts and choose from multiple AI image models based on speed, quality, style, and task requirements.
+
+**02. Natural Language Image Editing**
+Existing images can be modified through direct text instructions, such as changing lighting, clothing, weather, backgrounds, or other visual elements.
+
+**03. Character Consistency**
+The platform can maintain up to five characters across edits and combine multiple reference images while preserving character identity.
+
+**04. Multi-Image Fusion**
+Users can blend product images, reference photos, and character materials into a single generation workflow for more controlled visual compositions.
+
+**05. AI Video Generation**
+The platform supports short video generation from text and visual references, with access to multiple video models and different generation settings.
+
+**06. High-Resolution Enhancement**
+AI Image Editor supports 2K and 4K output for supported workflows, making generated visuals more suitable for professional and commercial applications.
+
+---
+
+## 6. useCases
+
+**E-commerce Content**
+Brands can edit product photos, change backgrounds, create new product compositions, and generate promotional visual assets without traditional photoshoots.
+
+**Marketing and Advertising**
+Marketing teams can produce campaign graphics, posters, social media creatives, and product visuals using prompts and reference images.
+
+**Creative Design**
+Designers can rapidly explore concepts, styles, characters, and compositions while iterating on existing images through natural-language instructions.
+
+**Social Media Content**
+Creators can turn ideas and reference images into finished visuals and short videos for social platforms and other digital content channels.
+
+---
+
+## 7. quickFacts
+
+**domainRating:** DR 45 (estimated)
+
+**platforms:** Web, API
+
+**languages:** English, Chinese, Japanese, Korean, Spanish, French, German, Portuguese, Italian, Dutch, Polish, Turkish, Hindi
+
+---
+
+## 8. faqs
+
+**question:** Is AI Image Editor free to use?
+**answer:** Yes. The platform provides free credits every day and does not require a credit card to start. Paid Basic, Pro, and Max plans provide larger monthly credit allocations and broader access to models and generation capacity. The current paid plans are $15, $39, and $160 per month respectively.
+
+**question:** What can the free plan do?
+**answer:** Free users can access the platform with daily credits for image and video generation. The available functionality depends on the current free allowance and model access. Paid plans increase the available credits and unlock additional subscriber-only models and higher usage limits.
+
+**question:** Does AI Image Editor provide an API?
+**answer:** Yes. AI Image Editor provides a REST API for programmatic image and video generation. The API supports multiple models through a unified interface, including image generation, video generation, task status tracking, credit management, and model discovery. API requests use an API key and are billed through the platform's credit system.
+
+**question:** How accurate is AI Image Editor?
+**answer:** There is no universal accuracy score because the platform supports multiple image and video models with different characteristics. Output quality depends on the selected model, prompt, reference material, and complexity of the requested edit. The platform recommends using high-quality source images and breaking complex edits into simpler steps when results lose detail or fail to follow instructions precisely.
+
+**question:** Can AI Image Editor content be used commercially?
+**answer:** The platform generally allows commercial use of generated content, subject to its terms and acceptable-use requirements. Users remain responsible for having the necessary rights to prompts, uploaded images, reference media, and other inputs. Commercial users should also ensure that generated content does not infringe third-party intellectual property, privacy, or other rights.
+
+
+# MusicGPT
+
+**seoTitle:** MusicGPT – AI Music Generator, Voice & Audio Studio
+
+**link:** [https://musicgpt.com/](https://musicgpt.com/)
+
+---
+
+## 0. categories
+
+**group**
+
+* **AI Music Generator** — MusicGPT generates complete songs, instrumentals, vocals, and other music from prompts, lyrics, or musical styles.
+* **AI Audio** — It combines music creation with voice, sound effects, audio editing, stem separation, and enhancement tools.
+* **Developer Tools** — MusicGPT provides an API for integrating music and audio generation capabilities into applications and workflows.
+
+**category**
+
+* **AI Music Generator** — Generates original music from natural-language prompts, lyrics, and defined musical styles.
+* **AI Voice Generator** — Provides text-to-speech, custom voice generation, and voice transformation capabilities.
+* **AI Audio Editor** — Supports remixing, extending, replacing, mastering, cleaning, and other audio editing workflows.
+* **AI Stem Splitter** — Separates vocals, instruments, and other musical components from audio tracks.
+
+---
+
+## 1. description
+
+AI music and audio platform for creating songs, vocals, sounds, and edited tracks.
 
 ---
 
@@ -503,75 +512,73 @@ AI audio platform for voice generation, cloning, dubbing, music, and sound creat
 
 ## 4. whatIs
 
-ElevenLabs is an AI audio platform focused on realistic speech generation, voice cloning, dubbing, music, sound effects, and speech recognition. It serves creators, developers, media companies, marketers, and businesses that need to generate, edit, localize, or automate audio content.
+MusicGPT is an AI-powered music and audio creation platform for generating songs, vocals, instrumentals, sound effects, and voice content from natural-language instructions. It also provides editing, stem separation, audio enhancement, transcription, and analysis tools in the same ecosystem.
 
-The platform also provides conversational AI agents and developer APIs for integrating voice and audio capabilities into applications and business workflows.
+It is designed for musicians, producers, content creators, developers, podcasters, and businesses that need AI-assisted audio production.
 
 ---
 
 ## 5. coreFeatures
 
-**01. AI Text-to-Speech**
-Converts written text into expressive, natural-sounding speech with controls designed for different voices, styles, and use cases.
+**01. AI Music Generation**
+MusicGPT can generate complete songs from prompts, lyrics, or specified musical styles. Users can also create instrumental or vocal-focused outputs.
 
-**02. Voice Cloning and Design**
-Users can clone compatible voices or create new voices based on descriptions, providing reusable voices for narration, characters, and branded content.
+**02. Custom Voice Music**
+Users can generate songs with custom AI voice profiles, allowing vocals to follow a selected voice style or identity.
 
-**03. AI Dubbing and Localization**
-Dubbing tools can automatically translate and dub audio or video into multiple languages while preserving speaker identity and emotional characteristics.
+**03. AI Audio Editing**
+Tools such as Remix, Inpaint, Extend, and Sing Over Instrumental allow users to modify existing audio, replace sections, continue tracks, or add vocals to instrumentals.
 
-**04. Speech-to-Text**
-ElevenLabs provides speech recognition for converting audio into text, with features such as speaker diarization and detailed timestamps.
+**04. Stem Separation**
+MusicGPT can isolate vocals, instruments, and other musical elements from existing tracks, including specialized separation for drums, bass, guitars, keys, strings, and other components.
 
-**05. AI Music and Sound Effects**
-Users can generate music, sound effects, soundscapes, and ambient audio from natural-language descriptions for creative and production workflows.
+**05. Voice and Sound Generation**
+The platform provides text-to-speech, voice changing, voice conversion, and sound-effect generation for broader audio production workflows.
 
-**06. Conversational AI Agents**
-ElevenLabs supports agents that can communicate through voice and chat, execute workflows, connect to external systems, and be tested and monitored before deployment.
+**06. Audio Enhancement and Analysis**
+Users can clean recordings, remove noise, echo, and reverb, master audio, convert file formats, detect key and BPM, transcribe speech, and convert audio into MIDI.
 
 ---
 
 ## 6. useCases
 
-**Video and Podcast Production**
-Creators can generate narration, character voices, sound effects, and music for videos, podcasts, audiobooks, and other media projects.
+**Music Production**
+Musicians and producers can generate song ideas, create instrumentals, experiment with vocals, remix tracks, and separate stems for further editing.
 
-**Content Localization**
-Media companies and creators can dub existing video and audio content into multiple languages while retaining natural-sounding voices and delivery.
+**Content Creation**
+YouTubers, podcasters, and video creators can produce background music, sound effects, voiceovers, and other audio assets for digital content.
 
-**Customer Service**
-Businesses can deploy AI voice or chat agents to handle customer conversations, automate support workflows, and connect conversations with business systems.
+**Audio Restoration**
+Creators can reduce background noise, echo, and reverb from recordings and prepare cleaner audio without relying entirely on traditional audio software.
 
 **Developer Applications**
-Developers can integrate text-to-speech, speech-to-text, voice conversion, music, sound effects, and dubbing capabilities into applications through APIs.
+Developers can use the MusicGPT API to integrate music generation, voice processing, stem separation, sound generation, transcription, and other audio capabilities into applications.
 
 ---
 
 ## 7. quickFacts
 
-**domainRating:** DR 86 (estimated)
+**domainRating:** DR 64 (estimated)
 
 **platforms:** Web, API, iOS, Android
 
-**languages:** English, Chinese, Japanese, Korean, Spanish, French, German, Italian, Portuguese, and other supported languages
+**languages:** English, German, Spanish, Korean, French, Italian, Portuguese, Arabic, Hindi, Japanese, Turkish, and other supported languages
 
 ---
 
 ## 8. faqs
 
-**question:** Is ElevenLabs free to use?
-**answer:** Yes. ElevenLabs offers a Free plan with a monthly allocation of credits and access to selected AI audio features. Paid plans increase usage limits and add capabilities such as commercial licensing, voice cloning options, and additional production features. The current Free plan includes 10,000 credits per month.
+**question:** Is MusicGPT free to use?
+**answer:** Yes. MusicGPT offers a free tier with 500 credits per month for core creative features. Free users can generate music and explore several audio tools, but commercial usage rights are reserved for paid plans. Paid subscriptions provide higher usage and additional capabilities.
 
-**question:** Does ElevenLabs offer a free API?
-**answer:** Yes. Most API endpoints are available on the Free plan, although API usage consumes credits from the account. Paid plans provide larger included allowances and higher limits. API pricing varies by service, with different billing models for text-to-speech, speech-to-text, dubbing, music, and audio processing.
+**question:** What can MusicGPT generate for free?
+**answer:** The free tier provides access to core music-generation workflows, including complete songs and instrumental generation, along with sound effects and other selected tools. Free users can download generated audio without needing a paid subscription. The available credits limit how much content can be generated each month.
 
-**question:** How accurate is ElevenLabs speech recognition?
-**answer:** ElevenLabs provides a speech-to-text model designed for high transcription accuracy and currently advertises up to 98% accuracy for its Scribe model. Actual results can vary depending on audio quality, accents, background noise, speakers, and language. Critical transcripts should still be reviewed when exact wording matters.
+**question:** Does MusicGPT have an API?
+**answer:** Yes. MusicGPT provides a dedicated API for developers, with endpoints for music generation, custom voice music, remixing, cover songs, sound effects, text-to-speech, voice changing, stem separation, audio enhancement, transcription, and analysis. The API supports asynchronous jobs and webhooks for tracking generation status. API access has separate usage-based pricing.
 
-**question:** Can ElevenLabs clone a voice?
-**answer:** Yes. ElevenLabs provides instant and professional voice cloning options depending on the subscription plan. Users can create reusable custom voices from voice samples for supported applications. Voice cloning should only be performed with appropriate authorization from the voice owner.
+**question:** How accurate is MusicGPT?
+**answer:** MusicGPT does not provide a universal numerical accuracy score because its outputs are generative rather than deterministic transcription or classification results. Music quality depends on the prompt, lyrics, selected model, style, and other generation parameters. For transcription and audio analysis features, results can also vary with audio quality and source material.
 
-**question:** Is ElevenLabs suitable for commercial use?
-**answer:** Yes, but commercial rights depend on the subscription plan and specific feature being used. The Free plan is more restricted, while paid plans such as Starter and above include commercial-use licensing for eligible content. Businesses should also review the applicable voice, music, dubbing, and model-specific terms before commercial distribution.
-
-
+**question:** Can MusicGPT content be used commercially?
+**answer:** Paid MusicGPT plans include commercial usage rights for eligible generated content. The free tier is intended for personal use and does not provide the same commercial license. Users are also responsible for ensuring that uploaded material used for remixing, covers, or transformations is properly licensed.

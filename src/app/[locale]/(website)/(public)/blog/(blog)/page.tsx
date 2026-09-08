@@ -5,12 +5,22 @@ import { siteConfig } from "@/config/site";
 import { getBlogs } from "@/data/blog";
 import { POSTS_PER_PAGE } from "@/lib/constants";
 import { constructMetadata } from "@/lib/metadata";
+import type { Metadata } from "next";
 
-export const metadata = constructMetadata({
-  title: "Blog",
-  description: "Read our latest blog posts",
-  canonicalUrl: `${siteConfig.url}/blog`,
-});
+export async function generateMetadata({
+  params,
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  // zh-CN blog index duplicates the English CMS-driven list => noindex.
+  return constructMetadata({
+    title: "Blog",
+    description: "Read our latest blog posts",
+    canonicalUrl: `${siteConfig.url}/blog`,
+    locale: params.locale,
+    noIndex: params.locale === "zh-CN",
+  });
+}
 
 export default async function BlogIndexPage({
   searchParams,

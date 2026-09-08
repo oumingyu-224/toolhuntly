@@ -41,12 +41,14 @@ export async function generateMetadata({
   ogImageUrl.searchParams.append("description", collection.description || "");
   ogImageUrl.searchParams.append("type", "Collection");
 
+  // zh-CN collection pages mirror the English CMS content => noindex them.
   return constructMetadata({
     title: `${collection.name}`,
     description: collection.description,
     canonicalUrl: `${siteConfig.url}/collection/${params.slug}`,
     // image: ogImageUrl.toString(),
     locale: params.locale,
+    noIndex: params.locale === "zh-CN",
   });
 }
 

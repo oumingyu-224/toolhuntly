@@ -36,12 +36,15 @@ export async function generateMetadata({
   ogImageUrl.searchParams.append("description", tag.description || "");
   ogImageUrl.searchParams.append("type", "Tag");
 
+  // Tag pages are low-quality template aggregations (same template, only the
+  // tag word changes) => noindex,follow and excluded from the sitemap.
   return constructMetadata({
     title: `${tag.name}`,
     description: tag.description,
     canonicalUrl: `${siteConfig.url}/tag/${params.slug}`,
     // image: ogImageUrl.toString(),
     locale: params.locale,
+    noIndex: true,
   });
 }
 

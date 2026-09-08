@@ -7,12 +7,22 @@ import { siteConfig } from "@/config/site";
 import { getCollections } from "@/data/collection";
 import { COLLECTIONS_PER_PAGE } from "@/lib/constants";
 import { constructMetadata } from "@/lib/metadata";
+import type { Metadata } from "next";
 
-export const metadata = constructMetadata({
-  title: "Collection",
-  description: "Explore by collection",
-  canonicalUrl: `${siteConfig.url}/collection`,
-});
+export async function generateMetadata({
+  params,
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  // zh-CN collection index duplicates the English CMS-driven list => noindex.
+  return constructMetadata({
+    title: "Collection",
+    description: "Explore by collection",
+    canonicalUrl: `${siteConfig.url}/collection`,
+    locale: params.locale,
+    noIndex: params.locale === "zh-CN",
+  });
+}
 
 /**
  * https://www.uneed.best/alternatives

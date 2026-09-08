@@ -31,12 +31,14 @@ export async function generateMetadata({
   ogImageUrl.searchParams.append("description", category.description || "");
   ogImageUrl.searchParams.append("type", "Blog Category");
 
+  // zh-CN blog category pages mirror the English CMS content => noindex.
   return constructMetadata({
     title: `${category.name}`,
     description: category.description,
     canonicalUrl: `${siteConfig.url}/blog/category/${params.slug}`,
     // image: ogImageUrl.toString(),
     locale: params.locale,
+    noIndex: params.locale === "zh-CN",
   });
 }
 
