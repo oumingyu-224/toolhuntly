@@ -7,7 +7,7 @@ import { PricePlans, ProPlanStatus, SponsorPlanStatus } from "@/lib/submission";
 import { getItemLinkInWebsite } from "@/lib/utils";
 import { sanityClient } from "@/sanity/lib/client";
 import { headers } from "next/headers";
-import type Stripe from "stripe";
+import Stripe from "stripe";
 
 /**
  * Stripe webhook handler
@@ -25,10 +25,16 @@ export async function POST(req: Request) {
   let event: Stripe.Event;
 
   try {
-    event = stripe.webhooks.constructEvent(
+    // constructEventAsync + SubtleCryptoProvider: the sync constructEvent
+    // relies on Node crypto, unavailable on the Cloudflare Workers runtime.
+    // The 5th argument supplies the Web Crypto provider used to verify the
+    // Stripe-Signature header.
+    event = await stripe.webhooks.constructEventAsync(
       body,
       signature,
       process.env.STRIPE_WEBHOOK_SECRET,
+      undefined,
+      Stripe.createSubtleCryptoProvider(),
     );
   } catch (error) {
     console.error("Stripe webhook error:", error);

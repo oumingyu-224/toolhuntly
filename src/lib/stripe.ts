@@ -25,6 +25,10 @@ function initStripe(): Stripe | null {
     _stripe = new Stripe(apiKey, {
       apiVersion: "2024-04-10",
       typescript: true,
+      // NOTE: default fetch-based HttpClient is Workers-compatible since
+      // stripe-node v11; webhook signature verification on Cloudflare
+      // Workers passes Stripe.createSubtleCryptoProvider() as the 5th
+      // argument of constructEventAsync (see app/api/webhook/route.ts).
     });
   } catch (error) {
     if (typeof console !== "undefined") {

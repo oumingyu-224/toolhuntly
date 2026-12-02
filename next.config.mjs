@@ -1,4 +1,5 @@
 import createNextIntlPlugin from "next-intl/plugin";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
@@ -53,3 +54,7 @@ const nextConfig = {
 };
 
 export default withNextIntl(nextConfig);
+
+// OpenNext Cloudflare adapter: integrate local dev server with CF bindings.
+// https://opennext.js.org/cloudflare/get-started#12-develop-locally
+initOpenNextCloudflareForDev();
