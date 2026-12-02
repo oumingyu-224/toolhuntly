@@ -136,5 +136,9 @@ export default auth((req) => {
 // https://nextjs.org/docs/app/building-your-application/routing/middleware#matcher
 // https://clerk.com/docs/references/nextjs/auth-middleware#usage
 export const config = {
-  matcher: ["/((?!.+\\.[\\w]+$|_next).*)", "/", "/(api|trpc)(.*)"],
+  // /api (incl. /api/auth) must NOT run through this middleware: the wrapped
+  // NextAuth `auth` layer re-issues the session cookie on responses passing
+  // through it, which overwrites the signout handler's cookie deletion and
+  // makes sign-out ineffective. API auth checks live in the route handlers.
+  matcher: ["/((?!.+\\.[\\w]+$|_next|api).*)", "/"],
 };
