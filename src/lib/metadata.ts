@@ -91,7 +91,7 @@ const DEFAULT_HOME_TITLES: Record<string, string> = {
 const DEFAULT_HOME_DESCRIPTIONS: Record<string, string> = {
   en: siteConfig.description,
   "zh-CN":
-    "发现最好用的 AI 工具——每日精选。在 ToolHuntly 浏览写作、图片、视频、编程等 AI 工具。",
+    "ToolHuntly 每日精选全球最好用的 AI 工具，覆盖 AI 写作、AI 绘图、AI 视频、AI 编程等热门分类，提供工具评测与最佳替代方案对比，帮你快速找到适合工作和创作场景的人工智能产品。",
 };
 
 /**

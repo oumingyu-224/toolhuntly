@@ -4,8 +4,10 @@ import { constructMetadata } from "@/lib/metadata";
 
 export const metadata = constructMetadata({
   title: "Login",
-  description: "Login to your account",
+  description:
+    "Log in to ToolHuntly to submit and manage your AI tool listings, track submission status, and keep your product profile up to date for AI users worldwide.",
   canonicalUrl: `${siteConfig.url}/auth/login`,
+  noIndex: true,
 });
 
 const LoginPage = () => {
