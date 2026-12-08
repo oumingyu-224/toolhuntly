@@ -35,6 +35,101 @@ interface ParsedItem {
   faqs: { question: string; answer: string }[];
 }
 
+/** Sanity image 字段结构（icon/image 通用，参照 batch-item-microlink.ts） */
+interface SanityImageRef {
+  _type: "image";
+  asset: { _type: "reference"; _ref: string };
+  alt: string;
+}
+
+const FETCH_UA =
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36";
+
+/** 下载图片为 Buffer，失败返回 null（带 warn 日志） */
+async function downloadImage(url: string, referer?: string): Promise<Buffer | null> {
+  try {
+    const res = await fetch(url, {
+      headers: { "User-Agent": FETCH_UA, ...(referer ? { Referer: referer } : {}) },
+      redirect: "follow",
+      signal: AbortSignal.timeout(20000),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const buf = Buffer.from(await res.arrayBuffer());
+    if (buf.length === 0) throw new Error("empty file");
+    return buf;
+  } catch (error) {
+    console.warn(`[warn] 图片下载失败: ${url} (${error instanceof Error ? error.message : error})`);
+    return null;
+  }
+}
+
+/** 从官网首页 HTML 提取 og:image 绝对 URL，取不到返回 null */
+async function extractOgImage(link: string): Promise<string | null> {
+  try {
+    const res = await fetch(link, {
+      headers: { "User-Agent": FETCH_UA },
+      redirect: "follow",
+      signal: AbortSignal.timeout(20000),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const html = await res.text();
+    const m =
+      html.match(/<meta[^>]*property=["']og:image["'][^>]*content=["']([^"']+)["']/i) ||
+      html.match(/<meta[^>]*content=["']([^"']+)["'][^>]*property=["']og:image["']/i);
+    if (!m) return null;
+    return new URL(m[1].replace(/&amp;/g, "&"), link).toString();
+  } catch (error) {
+    console.warn(`[warn] og:image 提取失败: ${link} (${error instanceof Error ? error.message : error})`);
+    return null;
+  }
+}
+
+/**
+ * 按官网 link 取 logo(icon) 与首页截图(image) 并上传 Sanity assets。
+ * icon：Google s2 favicon 接口（免 key）；image：og:image 优先，没有则用 thum.io 免费截图。
+ * 返回 { icon, image } 字段对象；单项失败只跳过该项，全部失败返回 {}。
+ */
+async function fetchWebsiteAssets(name: string, link: string): Promise<{ icon?: SanityImageRef; image?: SanityImageRef }> {
+  const result: { icon?: SanityImageRef; image?: SanityImageRef } = {};
+  try {
+    const hostname = new URL(link).hostname.replace(/^www\./, "");
+    const iconUrl = `https://www.google.com/s2/favicons?domain=${hostname}&sz=128`;
+    const ogImage = await extractOgImage(link);
+    const imageUrl = ogImage || `https://image.thum.io/get/width/1200/crop/800/${link}`;
+
+    const [iconBuf, imageBuf] = await Promise.all([
+      downloadImage(iconUrl),
+      downloadImage(imageUrl, ogImage ? link : undefined),
+    ]);
+
+    if (iconBuf) {
+      const asset = await client.assets.upload("image", iconBuf, {
+        filename: `${slugify(name)}_logo.png`,
+      });
+      result.icon = {
+        _type: "image",
+        asset: { _type: "reference", _ref: asset._id },
+        alt: `Logo of ${name}`,
+      };
+      console.log(`[icon uploaded] ${name}`);
+    }
+    if (imageBuf) {
+      const asset = await client.assets.upload("image", imageBuf, {
+        filename: `${slugify(name)}_image.png`,
+      });
+      result.image = {
+        _type: "image",
+        asset: { _type: "reference", _ref: asset._id },
+        alt: `Screenshot of ${name}`,
+      };
+      console.log(`[image uploaded] ${name}`);
+    }
+  } catch (error) {
+    console.warn(`[warn] icon/image 获取失败，跳过: ${name} (${error instanceof Error ? error.message : error})`);
+  }
+  return result;
+}
+
 /** 解析一个工具块内的字段（兼容 ## / ### / #### 层级，逐行扫描） */
 function parseFieldBlocks(body: string): Record<string, string> {
   const fields: Record<string, string> = {};
@@ -296,10 +391,18 @@ async function main() {
       publishDate: new Date().toISOString(),
     };
 
+    // icon/image：按 link 取官网 logo 与首页截图并上传（失败只 warn，不阻断导入）
+    let mediaFields: { icon?: SanityImageRef; image?: SanityImageRef } = {};
+    if (item.link) {
+      mediaFields = await fetchWebsiteAssets(item.name, item.link);
+    } else {
+      console.warn(`[warn] 缺少 link，跳过 icon/image 获取: ${item.name}`);
+    }
+
     if (existing) {
       await client
         .patch(existing._id)
-        .set(contentFields)
+        .set({ ...contentFields, ...mediaFields })
         .commit();
       console.log(`[updated] ${item.name}`);
     } else {
@@ -308,6 +411,7 @@ async function main() {
         name: item.name,
         slug: { _type: "slug", current: slugify(item.name) },
         ...contentFields,
+        ...mediaFields,
       });
       console.log(`[created] ${item.name}`);
     }
