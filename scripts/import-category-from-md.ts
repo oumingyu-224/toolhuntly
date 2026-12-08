@@ -17,7 +17,7 @@ const client = createClient({
   token: process.env.SANITY_API_TOKEN,
 });
 
-const MD_PATH = path.join(process.cwd(), "category.md");
+const MD_PATH = path.join(process.cwd(), "Agent必读", "15. 数据：分类内容.md");
 const JSON_OUTPUT = path.join(process.cwd(), "category-import.json");
 
 interface ParsedCategory {
