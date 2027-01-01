@@ -179,7 +179,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       const lastModified = new Date(page._updatedAt).toISOString();
       // Page 页面在顶级 [slug] 路由（如 /about），不是 /page/about
       // 仅英文版；zh-CN 版与英文重复 noindex，privacy/terms 法律页 noindex
-      if (page.slug === "privacy" || page.slug === "terms") {
+      // about 已在 staticRoutes 输出，此处跳过避免重复（2027-01-01）
+      if (page.slug === "privacy" || page.slug === "terms" || page.slug === "about") {
         continue;
       }
       const routeUrl = `/${page.slug}`;
