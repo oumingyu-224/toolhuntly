@@ -134,14 +134,15 @@ export default async function CategoryIndexPage() {
               const Icon = getIconForGroup(group.name || "");
               const iconColor = getColorForGroup(group.name || "");
               return (
-                <Link
+                // 2027-01-01 /group 页 301 下架后，侧边导航改为页内锚点（section id 保留）
+                <a
                   key={group._id}
-                  href={`/group/${group.slug?.current ?? ""}`}
+                  href={`#${slugifyId(group.name || "")}`}
                   className="group flex shrink-0 items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground lg:rounded-lg"
                 >
                   <Icon className={`h-5 w-5 shrink-0 ${iconColor}`} />
                   <span className="whitespace-nowrap">{group.name}</span>
-                </Link>
+                </a>
               );
             })}
           </nav>
@@ -155,15 +156,13 @@ export default async function CategoryIndexPage() {
             const iconColor = getColorForGroup(group.name || "");
             return (
               <section key={group._id} id={groupId} className="scroll-mt-24">
-                <Link
-                  href={`/group/${group.slug?.current ?? ""}`}
-                  className="mb-4 flex items-center gap-3 border-b pb-3 transition-colors hover:text-foreground/80"
-                >
+                {/* 2027-01-01 /group 页 301 下架：分组标题去掉链接，只留文字 */}
+                <div className="mb-4 flex items-center gap-3 border-b pb-3">
                   <Icon className={`h-6 w-6 ${iconColor}`} />
                   <h2 className="text-xl font-bold md:text-2xl">
                     {group.name}
                   </h2>
-                </Link>
+                </div>
 
                 {group.categories.length > 0 ? (
                   <div className="grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 md:grid-cols-3">

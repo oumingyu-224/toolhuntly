@@ -71,6 +71,33 @@ export default auth((req) => {
     return Response.redirect(new URL(newPath, nextUrl), 301);
   }
 
+  // 2027-01-01 SEO 清理（排期 01-01/01-02）：8 个 /group 页与 2 个 0 工具分类页 301 下架。
+  // 映射来源：逐页实测——group 页是下辖 2~4 个分类页工具的并集，落点取并集中最主要的分类；
+  // 0 工具分类落点取上级 /category（主题不同，不并入具体分类）。
+  const legacyRedirects: Record<string, string> = {
+    "/group/video": "/category/ai-video-generator",
+    "/group/image-design": "/category/ai-image-generator",
+    "/group/voice-audio": "/category/ai-voice-generator",
+    "/group/writing-text": "/category/ai-translator",
+    "/group/productivity": "/category/ai-chatbot",
+    "/group/marketing-advertising": "/category/ai-marketing",
+    "/group/coding-dev": "/category/ai-code-generator",
+    "/group": "/category",
+    "/category/ai-creative-suite": "/category",
+    "/category/ai-voice-cloning": "/category/ai-voice-generator",
+  };
+  const normalizedPath =
+    pathname.length > 1 && pathname.endsWith("/")
+      ? pathname.slice(0, -1)
+      : pathname;
+  const redirectTarget = legacyRedirects[normalizedPath];
+  if (redirectTarget) {
+    return Response.redirect(
+      new URL(`${redirectTarget}${nextUrl.search}`, nextUrl),
+      301,
+    );
+  }
+
   // For page routes, let next-intl handle the locale first
   const intlResponse = intlMiddleware(req);
 

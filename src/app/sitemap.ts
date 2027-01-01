@@ -12,21 +12,12 @@ import {
   blogListQueryForSitemap,
   categoryListQueryForSitemap,
   collectionListQueryForSitemap,
-  groupListQueryForSitemap,
   itemListQueryForSitemap,
   pageListQueryForSitemap,
 } from "@/sanity/lib/queries";
 import collection from "@/sanity/schemas/documents/directory/collection";
 import { siteConfig } from "@/config/site";
 import type { MetadataRoute } from "next";
-
-// 本地类型：groupListQueryForSitemap 为新增查询，sanity.types.ts 尚未生成对应 Result
-type GroupListQueryForSitemapResult = Array<{
-  _id: string;
-  _updatedAt: string;
-  slug: string | null;
-  count?: number;
-}>;
 
 // 统一使用 www 主域，输出绝对 URL（协议要求）
 const site_url = siteConfig.url;
@@ -50,7 +41,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { en: "", zh: "zh-CN", lastModified: new Date() },
     { en: "search", zh: "zh-CN/search", lastModified: new Date() },
     { en: "category", lastModified: new Date() },
-    { en: "group", lastModified: new Date() },
     { en: "tag", lastModified: new Date() },
     { en: "collection", lastModified: new Date() },
     { en: "blog", lastModified: new Date() },
@@ -79,7 +69,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     blogListQueryResult,
     blogCategoryListQueryResult,
     pageListQueryResult,
-    groupListQueryResult,
   ] = await Promise.all([
     sanityFetch<ItemListQueryForSitemapResult>({
       query: itemListQueryForSitemap,
@@ -99,9 +88,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }),
     sanityFetch<PageListQueryForSitemapResult>({
       query: pageListQueryForSitemap,
-    }),
-    sanityFetch<GroupListQueryForSitemapResult>({
-      query: groupListQueryForSitemap,
     }),
   ]);
 
@@ -143,17 +129,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  for (const group of groupListQueryResult) {
-    if (group.slug) {
-      const lastModified = new Date(group._updatedAt).toISOString();
-      const routeUrl = `/group/${group.slug}`;
-      sitemapList.push(
-        { url: `${site_url}${routeUrl}`, lastModified },
-      );
-    } else {
-      console.warn(`sitemap, group slug invalid, id:${group._id}`);
-    }
-  }
+  // /group 页 2027-01-01 整体 301 下架（8 个子页 + 索引页），不再进入 sitemap。
 
   // tag 详情页整体 noindex（低质模板聚合页），不再进入 sitemap。
 
